@@ -1,0 +1,57 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2znhyg_2lztx5.js"
+3:"/_next/static/chunks/3wlsc4yhfjd3_.js"
+4:I[45345,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[17617,["$2","$3"],"default"]
+8:I[71645,["$2","$3"],"default"]
+21:"ViewportBoundary"
+22:I[97367,["$2","$3"],"$21"]
+23:"MetadataBoundary"
+24:I[97367,["$2","$3"],"$23"]
+25:"$Sreact.suspense"
+:HL["/_next/static/chunks/1gu4otncbeqtq.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"innhold","className":"innhold side","tabIndex":-1,"children":["$","article",null,{"className":"bolk","children":[["$","$L7",null,{"className":"tilbake","til":"/blogg","children":"Alle innlegg"}],["$","h1",null,{"children":"Derfor betyr gratis basket så mye: Theodor om UXTREME"}],["$","p",null,{"className":"naar","children":"19. mars 2026 · Patrik Widenqvist"}],["$","figure",null,{"children":[["$","img",null,{"src":"/bilder/sider/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme-hero.webp","alt":"","loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"En trening med Uxtreme i 2023(?)"}]]}],[["$","p","0",{"children":["For mange ungdommer kan gratis aktivitet være forskjellen på å bli med eller å bli stående utenfor. Theodor Jacobsen Widenqvist mener tilbudet hos UXTREME betyr mye, både for enkeltungdom og for byen som helhet."]}],["$","p","1",{"children":["Theodor bruker mye tid i basketballmiljøet og kjenner godt til hva UXTREME betyr i praksis. Når han skal beskrive tilbudet, sier han at han synes det er veldig bra. Ikke bare fordi han selv liker basket, men fordi gratis aktiviteter for barn og unge er vanskelige å finne."]}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]]}]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"sti","t":"c","k":"blogg/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme","s":["blogg","personvern"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gu4otncbeqtq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2znhyg_2lztx5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3wlsc4yhfjd3_.js","async":true}]],["$","html",null,{"lang":"nb","className":"_5QzBrq_variable pXXCWW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--j-accent:#ff5a50;--j-accent-rgb:255 90 80;--j-button:#d3121a;--j-on-button:#ffffff;--j-accent-deep:#973c39;--j-accent-light:#ff5a50;--j-main:#d3121a;--j-main-rgb:211 18 26;--j-main-deep:#ad131a;--j-soft-rgb:255 210 207;--j-ink:#17181c;--j-ink-rgb:23 24 28;--j-ink-2:#292a2d;--j-ink-2-rgb:41 42 45;--j-ink-3:#3f4043;--j-ink-muted:#6c6c6d;--j-paper:#f7f5f2;--j-paper-rgb:247 245 242;--j-paper-2:#faf9f7;--j-paper-2-rgb:250 249 247;--j-paper-3:#d8d6d4;--j-paper-muted:#a2a1a1;--j-night:#0f1118;--j-night-rgb:15 17 24;--j-veil-0:#10214d;--j-veil-1:#16306a;--j-veil-2:#32497c;--j-veil-day-0:#0b1534;--j-veil-day-1:#192a57;--j-veil-day-2:#22386e;--display:var(--font-display), sans-serif;--body:var(--font-body), system-ui, sans-serif;--mono:ui-monospace, \"SFMono-Regular\", Consolas, monospace;--j-note-font:var(--font-body), system-ui, sans-serif}"}}]}],["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#innhold","children":"Hopp til innholdet"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"lost","children":[["$","h1",null,{"children":"Utenfor banen"}],["$","p",null,{"children":"Siden du leter etter finnes ikke."}],["$","a",null,{"className":"btn","href":"/","children":"Til forsiden"}]]}],[]]}],["$","footer",null,{"className":"site-footer","children":[["$","span",null,{"children":"Rolvsøy Streetbasketball Klubb · Org.nr. 929 304 829"}],["$","nav",null,{"aria-label":"Sosiale medier","children":[["$","$L7","Instagram",{"til":"https://www.instagram.com/uxtremebasket","children":"Instagram"}],["$","$L7","TikTok",{"til":"https://www.tiktok.com/@uxtreme","children":"TikTok"}],["$","$L7","Facebook",{"til":"https://www.facebook.com/uxtremebasketball","children":"Facebook"}],["$","$L7","YouTube",{"til":"https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw","children":"YouTube"}],["$","$L7","LinkedIn",{"til":"https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb","children":"LinkedIn"}]]}],["$","$L7",null,{"til":"/personvern","children":"Personvern"}]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#17181d"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Derfor betyr gratis basket så mye: Theodor om UXTREME | Uxtreme"}],["$","meta","1",{"name":"description","content":"Hva betyr gratis basketball egentlig? For Theodor handler det om inkludering, nye muligheter og et sted der ungdom kan komme som de er og bli en del av et fellesskap."}],["$","link","2",{"rel":"canonical","href":"https://www.ux3m.com/blogg/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme"}],["$","meta","3",{"property":"og:title","content":"Derfor betyr gratis basket så mye: Theodor om UXTREME"}],["$","meta","4",{"property":"og:description","content":"Hva betyr gratis basketball egentlig? For Theodor handler det om inkludering, nye muligheter og et sted der ungdom kan komme som de er og bli en del av et fellesskap."}],["$","meta","5",{"property":"og:url","content":"https://www.ux3m.com/blogg/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme"}],["$","meta","6",{"property":"og:image","content":"https://www.ux3m.com/bilder/sider/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme-hero.webp"}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],"$L2d"]}],"p":"$@2e","v":null,"s":"$a"}},"u":"$@2f","b":"ajemdkVtkKvVjx02_VH2r"}
+30:I[97367,["$2","$3"],"OutletBoundary"]
+32:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/19iatc9nxad0z.css","style"]
+:HL["/_next/static/chunks/1d_8p2hwj756r.css","style"]
+f:["$","h2","2",{"children":["Flere får sjansen til å være med"]}]
+10:["$","p","3",{"children":["Det første han trekker frem, er hva det betyr at tilbudet er gratis. For ham er det enkelt:"]}]
+11:["$","p","4",{"children":["Det gjør at flere kan være med."]}]
+12:["$","p","5",{"children":["Når økonomi ikke blir en hindring, blir terskelen lavere for å prøve noe nytt. Theodor tror helt klart at flere tør å teste basketball når det ikke koster noe. Det gjør noe med tilgjengeligheten, men også med tryggheten rundt det å komme inn i et nytt miljø."]}]
+13:["$","h2","6",{"children":["Et sted man kan komme som man er"]}]
+14:["$","p","7",{"children":["Theodor peker også på noe som kanskje er enda viktigere enn selve gratisprinsippet: følelsen av å bli inkludert."]}]
+15:["$","p","8",{"children":["Når han snakker om hva det betyr å kunne komme som man er, sier han at det handler om at klubben ikke stenger noen ute fordi de kanskje ikke er som alle andre. Det gjør tilbudet mer åpent og mer menneskelig."]}]
+16:["$","p","9",{"children":["Han opplever også at UXTREME er mer enn bare basket. For ham handler det om et miljø der unge kan lære nye ting, få ansvar og kjenne at de blir tatt på alvor dersom de vil bidra."]}]
+17:["$","h2","10",{"children":["Mer enn aktivitet"]}]
+18:["$","p","11",{"children":["Det som skiller UXTREME ut, mener Theodor, er at man virkelig kan føle seg inkludert. Ikke bare som spiller, men som person. Han sier også at slike tilbud betyr mye for Fredrikstad, fordi de gir ungdom noe bra å bruke tiden sin på."]}]
+19:["$","p","12",{"children":["Når ungdom får et sted å være, med aktivitet, fellesskap og voksne som bryr seg, kan det bidra til at færre bare henger rundt uten mål og retning. Det er ikke bare bra for dem som allerede spiller, men for hele byen."]}]
+1a:["$","p","13",{"children":["Theodor er tydelig når han blir spurt om hvor viktig det er at noen faktisk satser på ungdom på denne måten."]}]
+1b:["$","h2","14",{"children":["Superviktig. Ungdommen er fremtiden."]}]
+1c:["$","p","15",{"children":["Det er et enkelt svar, men et sterkt budskap."]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/19iatc9nxad0z.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1d_8p2hwj756r.css","precedence":"next"}]
+1f:["$","$L30",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+26:["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","8",{"name":"twitter:title","content":"Derfor betyr gratis basket så mye: Theodor om UXTREME"}]
+28:["$","meta","9",{"name":"twitter:description","content":"Hva betyr gratis basketball egentlig? For Theodor handler det om inkludering, nye muligheter og et sted der ungdom kan komme som de er og bli en del av et fellesskap."}]
+29:["$","meta","10",{"name":"twitter:image","content":"https://www.ux3m.com/bilder/sider/derfor-betyr-gratis-basket-sa-mye-theodor-om-uxtreme-hero.webp"}]
+2a:["$","link","11",{"rel":"icon","href":"/favicon.png","type":"image/png"}]
+2b:["$","link","12",{"rel":"apple-touch-icon","href":"/logo.png"}]
+2c:["$","$L32","13",{}]
+2d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+31:null
+2f:true
+a:C
+c:"$undefined"
+9:"$undefined"
+2e:"$undefined"
+20:"$undefined"

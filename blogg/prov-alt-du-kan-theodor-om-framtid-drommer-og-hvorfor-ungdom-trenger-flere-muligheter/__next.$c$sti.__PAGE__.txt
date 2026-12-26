@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2znhyg_2lztx5.js"
+3:"/_next/static/chunks/3wlsc4yhfjd3_.js"
+4:I[45345,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[17617,["$2","$3"],"default"]
+8:I[71645,["$2","$3"],"default"]
+27:"ViewportBoundary"
+28:I[97367,["$2","$3"],"$27"]
+29:"MetadataBoundary"
+2a:I[97367,["$2","$3"],"$29"]
+2b:"$Sreact.suspense"
+:HL["/_next/static/chunks/1gu4otncbeqtq.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"innhold","className":"innhold side","tabIndex":-1,"children":["$","article",null,{"className":"bolk","children":[["$","$L7",null,{"className":"tilbake","til":"/blogg","children":"Alle innlegg"}],["$","h1",null,{"children":"«Prøv alt du kan»: Theodor om framtid, drømmer og hvorfor ungdom trenger flere muligheter"}],["$","p",null,{"className":"naar","children":"21. mars 2026 · Patrik Widenqvist"}],["$","figure",null,{"children":[["$","img",null,{"src":"/bilder/sider/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter-hero.webp","alt":"","loading":"lazy","decoding":"async"}],"$undefined"]}],[["$","figure","0",{"className":"hoy","children":[["$","img",null,{"src":"/bilder/sider/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter-1.webp","alt":"På en tur med laget til Gausta toppen - det er viktig å skape et liv og et lag utenfor baskethallen.","width":1143,"height":1400,"loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"På en tur med laget til Gausta toppen - det er viktig å skape et liv og et lag utenfor baskethallen."}]]}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]]}]}],["$L23","$L24"],"$L25"]}],"p":"$@26","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"sti","t":"c","k":"blogg/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter","s":["blogg","personvern"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gu4otncbeqtq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2znhyg_2lztx5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3wlsc4yhfjd3_.js","async":true}]],["$","html",null,{"lang":"nb","className":"_5QzBrq_variable pXXCWW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--j-accent:#ff5a50;--j-accent-rgb:255 90 80;--j-button:#d3121a;--j-on-button:#ffffff;--j-accent-deep:#973c39;--j-accent-light:#ff5a50;--j-main:#d3121a;--j-main-rgb:211 18 26;--j-main-deep:#ad131a;--j-soft-rgb:255 210 207;--j-ink:#17181c;--j-ink-rgb:23 24 28;--j-ink-2:#292a2d;--j-ink-2-rgb:41 42 45;--j-ink-3:#3f4043;--j-ink-muted:#6c6c6d;--j-paper:#f7f5f2;--j-paper-rgb:247 245 242;--j-paper-2:#faf9f7;--j-paper-2-rgb:250 249 247;--j-paper-3:#d8d6d4;--j-paper-muted:#a2a1a1;--j-night:#0f1118;--j-night-rgb:15 17 24;--j-veil-0:#10214d;--j-veil-1:#16306a;--j-veil-2:#32497c;--j-veil-day-0:#0b1534;--j-veil-day-1:#192a57;--j-veil-day-2:#22386e;--display:var(--font-display), sans-serif;--body:var(--font-body), system-ui, sans-serif;--mono:ui-monospace, \"SFMono-Regular\", Consolas, monospace;--j-note-font:var(--font-body), system-ui, sans-serif}"}}]}],["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#innhold","children":"Hopp til innholdet"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"lost","children":[["$","h1",null,{"children":"Utenfor banen"}],["$","p",null,{"children":"Siden du leter etter finnes ikke."}],["$","a",null,{"className":"btn","href":"/","children":"Til forsiden"}]]}],[]]}],["$","footer",null,{"className":"site-footer","children":[["$","span",null,{"children":"Rolvsøy Streetbasketball Klubb · Org.nr. 929 304 829"}],["$","nav",null,{"aria-label":"Sosiale medier","children":[["$","$L7","Instagram",{"til":"https://www.instagram.com/uxtremebasket","children":"Instagram"}],["$","$L7","TikTok",{"til":"https://www.tiktok.com/@uxtreme","children":"TikTok"}],["$","$L7","Facebook",{"til":"https://www.facebook.com/uxtremebasketball","children":"Facebook"}],["$","$L7","YouTube",{"til":"https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw","children":"YouTube"}],["$","$L7","LinkedIn",{"til":"https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb","children":"LinkedIn"}]]}],["$","$L7",null,{"til":"/personvern","children":"Personvern"}]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#17181d"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"«Prøv alt du kan»: Theodor om framtid, drømmer og hvorfor ungdom trenger flere muligheter | Uxtreme"}],["$","meta","1",{"name":"description","content":"Theodor er 16 år og har allerede tydelige tanker om framtid, utvikling og hva ungdom trenger mer av i Fredrikstad. Hans budskap er enkelt: prøv alt du kan."}],["$","link","2",{"rel":"canonical","href":"https://www.ux3m.com/blogg/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter"}],["$","meta","3",{"property":"og:title","content":"«Prøv alt du kan»: Theodor om framtid, drømmer og hvorfor ungdom trenger flere muligheter"}],["$","meta","4",{"property":"og:description","content":"Theodor er 16 år og har allerede tydelige tanker om framtid, utvikling og hva ungdom trenger mer av i Fredrikstad. Hans budskap er enkelt: prøv alt du kan."}],["$","meta","5",{"property":"og:url","content":"https://www.ux3m.com/blogg/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter"}],"$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],"$L34"]}],"p":"$@35","v":null,"s":"$a"}},"u":"$@36","b":"ajemdkVtkKvVjx02_VH2r"}
+37:I[97367,["$2","$3"],"OutletBoundary"]
+39:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/19iatc9nxad0z.css","style"]
+:HL["/_next/static/chunks/1d_8p2hwj756r.css","style"]
+f:["$","p","1",{"children":["Theodor Jacobsen Widenqvist er bare 16 år, men han har allerede tydelige tanker om framtid, utvikling og hva ungdom i"]}]
+10:["$","p","2",{"children":["Fredrikstad trenger mer av. Han drømmer om basketball, om å leve av noe han liker, og om en by der flere unge får sjansen til å prøve noe nytt."]}]
+11:["$","p","3",{"children":["Theodor sier selv at han kanskje ikke tenker så mye på framtiden som han burde, men han vet likevel en del om hva han håper på. Først og fremst vil han bli så god som mulig i basketball. Kanskje spille utenlands. Kanskje til og med leve av sporten en dag."]}]
+12:["$","p","4",{"children":["Samtidig er det ikke bare basket som finnes i tankene hans. Han nevner også drømmer om å starte bedrift, og sier at han kunne tenke seg å jobbe som regissør eller skuespiller. Fellesnevneren er tydelig: han ønsker å leve av noe han faktisk liker."]}]
+13:["$","figure","5",{"className":"hoy","children":[["$","img",null,{"src":"/bilder/sider/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter-2.webp","alt":"En ugn Theodor får prøve ut kurven i Boråshallen i Borås, Sverige, etter at Borås Basket vunnet en kamp.","width":1050,"height":1400,"loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"En ugn Theodor får prøve ut kurven i Boråshallen i Borås, Sverige, etter at Borås Basket vunnet en kamp."}]]}]
+14:["$","h2","6",{"children":["Motivasjonen ligger i å bli bedre"]}]
+15:["$","p","7",{"children":["Når han får spørsmål om hva som motiverer ham, svarer han på en måte som sier mye om hvem han er:"]}]
+16:["$","p","8",{"children":["At han ikke er god nok i dag, og at det motiverer ham til å bli bedre i morgen."]}]
+17:["$","p","9",{"children":["Det handler ikke om å være perfekt. Det handler om utvikling. Om å bli litt bedre, litt tryggere og litt mer sikker på seg selv."]}]
+18:["$","p","10",{"children":["Målet hans for neste sesong er også tydelig: å bli mer selvsikker i alt han gjør."]}]
+19:["$","h2","11",{"children":["Hva ungdom trenger mer av"]}]
+1a:["$","p","12",{"children":["Theodor mener Fredrikstad trenger flere gratis aktiviteter for ungdom. Ikke bare ting som fyller tid, men tilbud som faktisk gir noe. Fellesskap. Opplevelser. Muligheten til å prøve noe nytt."]}]
+1b:["$","p","13",{"children":["Han trekker også frem behovet for flere haller, flere innendørs baner og flere steder der ungdom kan samles uten at alt handler om penger eller prestasjon."]}]
+1c:["$","p","14",{"children":["Det er også derfor han mener slike møteplasser betyr så mye. Å ha et sted man bare kan komme til, være med og føle seg velkommen, beskriver han som superviktig."]}]
+1d:["$","p","15",{"children":["",["$","em","1",{"children":"Basket byr på fart, spenning og masse fine prestasjoner."}],""]}]
+1e:["$","h2","16",{"children":["En enkel oppfordring til yngre ungdom"]}]
+1f:["$","p","17",{"children":["Når Theodor blir spurt om hva han ville sagt til en 13–14-åring som ikke helt har funnet sin greie ennå, kommer det et svar som passer perfekt som avslutning:"]}]
+20:["$","h2","18",{"children":["Prøv alt du kan, det er ikke så viktig."]}]
+21:["$","p","19",{"children":["Det ligger mye klokskap i den setningen. Ungdom trenger ikke alltid å vite med en gang hvem de skal være eller hva de skal bli. Noen ganger holder det å få muligheten til å prøve."]}]
+22:["$","p","20",{"children":["Og det er kanskje nettopp det Theodor håper folk sitter igjen med etter å ha lest historien hans: at flere får lyst til å teste en aktivitet, finne et fellesskap og kjenne at de også kan høre til et sted."]}]
+23:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/19iatc9nxad0z.css","precedence":"next"}]
+24:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1d_8p2hwj756r.css","precedence":"next"}]
+25:["$","$L37",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+2c:["$","meta","6",{"property":"og:image","content":"https://www.ux3m.com/bilder/sider/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter-hero.webp"}]
+2d:["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}]
+2e:["$","meta","8",{"name":"twitter:title","content":"«Prøv alt du kan»: Theodor om framtid, drømmer og hvorfor ungdom trenger flere muligheter"}]
+2f:["$","meta","9",{"name":"twitter:description","content":"Theodor er 16 år og har allerede tydelige tanker om framtid, utvikling og hva ungdom trenger mer av i Fredrikstad. Hans budskap er enkelt: prøv alt du kan."}]
+30:["$","meta","10",{"name":"twitter:image","content":"https://www.ux3m.com/bilder/sider/prov-alt-du-kan-theodor-om-framtid-drommer-og-hvorfor-ungdom-trenger-flere-muligheter-hero.webp"}]
+31:["$","link","11",{"rel":"icon","href":"/favicon.png","type":"image/png"}]
+32:["$","link","12",{"rel":"apple-touch-icon","href":"/logo.png"}]
+33:["$","$L39","13",{}]
+34:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+38:null
+36:true
+a:C
+c:"$undefined"
+9:"$undefined"
+35:"$undefined"
+26:"$undefined"

@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2znhyg_2lztx5.js"
+3:"/_next/static/chunks/3wlsc4yhfjd3_.js"
+4:I[45345,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[17617,["$2","$3"],"default"]
+8:I[71645,["$2","$3"],"default"]
+2b:"ViewportBoundary"
+2c:I[97367,["$2","$3"],"$2b"]
+2d:"MetadataBoundary"
+2e:I[97367,["$2","$3"],"$2d"]
+2f:"$Sreact.suspense"
+:HL["/_next/static/chunks/1gu4otncbeqtq.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"innhold","className":"innhold side","tabIndex":-1,"children":["$","article",null,{"className":"bolk","children":[["$","$L7",null,{"className":"tilbake","til":"/blogg","children":"Alle innlegg"}],["$","h1",null,{"children":"Ungt driv, store drømmer og trygg utvikling for ungdom"}],["$","p",null,{"className":"naar","children":"13. mars 2026 · Patrik Widenqvist"}],["$","figure",null,{"children":[["$","img",null,{"src":"/bilder/sider/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom-hero.webp","alt":"Ungdom som spiller proff basket i Europa. AI generert bilde","loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"Ungdom som spiller proff basket i Europa. AI generert bilde"}]]}],[["$","p","0",{"children":["Oppdatert: 15. mars"]}],["$","p","1",{"children":["Nico har store ambisjoner, men står samtidig trygt i noe viktig her og nå: å gi ungdom et sted å lære, prøve og utvikle seg. Med drømmer om basketball i Europa, tro på ungdom som lærer av ungdom og et gratis tilbud med lav terskel, ønsker han å vise at unge kan få til mye når de får muligheten."]}],["$","h2","2",{"children":["Drømmen om basketball i Europa – og noe eget ved siden av"]}],"$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26"]]}]}],["$L27","$L28"],"$L29"]}],"p":"$@2a","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"sti","t":"c","k":"blogg/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom","s":["blogg","personvern"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gu4otncbeqtq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2znhyg_2lztx5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3wlsc4yhfjd3_.js","async":true}]],["$","html",null,{"lang":"nb","className":"_5QzBrq_variable pXXCWW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--j-accent:#ff5a50;--j-accent-rgb:255 90 80;--j-button:#d3121a;--j-on-button:#ffffff;--j-accent-deep:#973c39;--j-accent-light:#ff5a50;--j-main:#d3121a;--j-main-rgb:211 18 26;--j-main-deep:#ad131a;--j-soft-rgb:255 210 207;--j-ink:#17181c;--j-ink-rgb:23 24 28;--j-ink-2:#292a2d;--j-ink-2-rgb:41 42 45;--j-ink-3:#3f4043;--j-ink-muted:#6c6c6d;--j-paper:#f7f5f2;--j-paper-rgb:247 245 242;--j-paper-2:#faf9f7;--j-paper-2-rgb:250 249 247;--j-paper-3:#d8d6d4;--j-paper-muted:#a2a1a1;--j-night:#0f1118;--j-night-rgb:15 17 24;--j-veil-0:#10214d;--j-veil-1:#16306a;--j-veil-2:#32497c;--j-veil-day-0:#0b1534;--j-veil-day-1:#192a57;--j-veil-day-2:#22386e;--display:var(--font-display), sans-serif;--body:var(--font-body), system-ui, sans-serif;--mono:ui-monospace, \"SFMono-Regular\", Consolas, monospace;--j-note-font:var(--font-body), system-ui, sans-serif}"}}]}],["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#innhold","children":"Hopp til innholdet"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"lost","children":[["$","h1",null,{"children":"Utenfor banen"}],["$","p",null,{"children":"Siden du leter etter finnes ikke."}],["$","a",null,{"className":"btn","href":"/","children":"Til forsiden"}]]}],[]]}],["$","footer",null,{"className":"site-footer","children":[["$","span",null,{"children":"Rolvsøy Streetbasketball Klubb · Org.nr. 929 304 829"}],["$","nav",null,{"aria-label":"Sosiale medier","children":[["$","$L7","Instagram",{"til":"https://www.instagram.com/uxtremebasket","children":"Instagram"}],["$","$L7","TikTok",{"til":"https://www.tiktok.com/@uxtreme","children":"TikTok"}],["$","$L7","Facebook",{"til":"https://www.facebook.com/uxtremebasketball","children":"Facebook"}],["$","$L7","YouTube",{"til":"https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw","children":"YouTube"}],["$","$L7","LinkedIn",{"til":"https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb","children":"LinkedIn"}]]}],["$","$L7",null,{"til":"/personvern","children":"Personvern"}]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#17181d"}]]}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ungt driv, store drømmer og trygg utvikling for ungdom | Uxtreme"}],["$","meta","1",{"name":"description","content":"Nico drømmer om basketball i Europa, tror på ungdom som lærer av ungdom, og vil gi unge et trygt og gratis tilbud å vokse i."}],["$","link","2",{"rel":"canonical","href":"https://www.ux3m.com/blogg/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom"}],["$","meta","3",{"property":"og:title","content":"Ungt driv, store drømmer og trygg utvikling for ungdom"}],["$","meta","4",{"property":"og:description","content":"Nico drømmer om basketball i Europa, tror på ungdom som lærer av ungdom, og vil gi unge et trygt og gratis tilbud å vokse i."}],["$","meta","5",{"property":"og:url","content":"https://www.ux3m.com/blogg/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom"}],["$","meta","6",{"property":"og:image","content":"https://www.ux3m.com/bilder/sider/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom-hero.webp"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],"$L30","$L31","$L32","$L33","$L34","$L35"]}]}],null]}],"$L36"]}],"p":"$@37","v":null,"s":"$a"}},"u":"$@38","b":"ajemdkVtkKvVjx02_VH2r"}
+39:I[97367,["$2","$3"],"OutletBoundary"]
+3b:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/19iatc9nxad0z.css","style"]
+:HL["/_next/static/chunks/1d_8p2hwj756r.css","style"]
+f:["$","p","3",{"children":["Basketball er fortsatt en stor del av framtidsdrømmen til Nico. Han ser for seg at han en dag kan spille et annet sted i Europa. Samtidig ønsker han å fortsette å bygge noe eget ved siden av."]}]
+10:["$","p","4",{"children":["Det sier mye om hvordan han tenker. For ham trenger ikke sport og entreprenørskap å stå i veien for hverandre. Tvert imot kan de styrke hverandre. Basketballen gir ham disiplin, retning og erfaring med å jobbe mot mål. Det han bygger utenfor banen gir rom for kreativitet, læring og egne idéer."]}]
+11:["$","p","5",{"children":["Denne kombinasjonen viser også noe viktig til andre unge: framtiden trenger ikke være bare én ting. Det går an å satse på flere sider av seg selv samtidig, så lenge man er villig til å legge ned arbeidet."]}]
+12:["$","figure","6",{"children":[["$","img",null,{"src":"/bilder/sider/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom-2.webp","alt":"En læringssituasjon hvor en ung person lærer en annen ung person. AI generert bilde","width":1400,"height":763,"loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"En læringssituasjon hvor en ung person lærer en annen ung person. AI generert bilde"}]]}]
+13:["$","h2","7",{"children":["Hvorfor ungdom lærer ekstra godt av ungdom"]}]
+14:["$","p","8",{"children":["Nico tror ungdom ofte lærer ekstra godt av andre ungdommer. En viktig grunn til det er at det blir lettere å relatere til hverandre. Avstanden føles mindre, og det kan gjøre det enklere å stille spørsmål, dele tanker og faktisk tørre å prøve."]}]
+15:["$","p","9",{"children":["Når noen på nesten samme alder forteller om egne erfaringer, kan det kjennes mer nært og oppnåelig. Det blir ikke bare teori eller råd på avstand. Det blir noe ekte, noe man kan kjenne seg igjen i."]}]
+16:["$","p","10",{"children":["Det betyr ikke at voksne ikke spiller en viktig rolle. Men ungdom-til-ungdom-læring kan skape en ekstra nærhet og motivasjon. I dette prosjektet er nettopp det en styrke. Nico lærer bort noe han selv står midt i, og det gjør innholdet både troverdig og relevant."]}]
+17:["$","h2","11",{"children":["Hva foreldre bør vite om tilbudet"]}]
+18:["$","p","12",{"children":["For foreldre som lurer på hva Ung Drop-In egentlig er, er budskapet tydelig. Dette skal være et trygt, gratis og lærerikt tilbud for ungdom."]}]
+19:["$","p","13",{"children":["Målet er å gi unge et miljø der de kan lære nye ferdigheter, teste egne idéer og møte andre i et inkluderende fellesskap. Det handler ikke bare om å lære noe praktisk. Det handler også om å bygge selvtillit, nysgjerrighet og tro på at egne idéer kan ha verdi."]}]
+1a:["$","p","14",{"children":["Når ungdom får et sted der det er lov å prøve, blir det ofte lettere å vokse. Det kan gi nye vennskap, mer engasjement og en følelse av å høre til i noe positivt."]}]
+1b:["$","h2","15",{"children":["Hvorfor dette også betyr noe for klubben"]}]
+1c:["$","p","16",{"children":["Et tilbud som dette kan ha verdi langt utover selve samlingene. Når ungdom får flere arenaer å utvikle seg på, kan det også styrke miljøet rundt dem."]}]
+1d:["$","p","17",{"children":["For klubben kan slike initiativ bidra til mer engasjement, sterkere fellesskap og flere måter å samle ungdom på. Det viser også at en klubb kan være mer enn bare trening og kamp. Den kan være et sted der unge mennesker får utvikle hele seg."]}]
+1e:["$","p","18",{"children":["Det er en viktig tanke bak prosjektet. Ikke bare å lære bort ferdigheter, men å bygge miljø, ansvar og framtidstro."]}]
+1f:["$","figure","19",{"children":[["$","img",null,{"src":"/bilder/sider/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom-3.webp","alt":"En gruppe ungdommer har klart å skape en app! AI generert bilde","width":1400,"height":763,"loading":"lazy","decoding":"async"}],["$","figcaption",null,{"children":"En gruppe ungdommer har klart å skape en app! AI generert bilde"}]]}]
+20:["$","h2","20",{"children":["Gi ungdom muligheter"]}]
+21:["$","p","21",{"children":["Det viktigste budskapet Nico ønsker å sende, er enkelt: Gi ungdom muligheter."]}]
+22:["$","p","22",{"children":["Når unge får tillit, plass og et trygt sted å prøve, kan det vokse fram mye bra. Ikke fordi alt skjer med en gang, men fordi noen får starte. Og noen ganger er det nettopp det som skal til for å skape noe som varer."]}]
+23:["$","p","23",{"children":["Takk Nico for alt du gjør for ungdommen i Fredrikstad og Sarpsborg, din innsats er uvurderlig og vi gleder oss til dagen vi i Rolvsøy Basket Uxtreme kan ta plassen som den største basketballklubben i Fredrikstad."]}]
+24:["$","p","24",{"children":["Vil du lese mer om ungdom, basketball, entreprenørskap og sterke initiativ i nærmiljøet? Følg bloggen videre for flere historier og oppdateringer."]}]
+25:["$","p","25",{"children":["Sjekk ut siden til OKO her"]}]
+26:["$","p","26",{"children":["",["$","$L7","1",{"til":"https://okobrand.shop/","children":"OKO Shop"}],""]}]
+27:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/19iatc9nxad0z.css","precedence":"next"}]
+28:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1d_8p2hwj756r.css","precedence":"next"}]
+29:["$","$L39",null,{"children":["$","$2f",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
+30:["$","meta","8",{"name":"twitter:title","content":"Ungt driv, store drømmer og trygg utvikling for ungdom"}]
+31:["$","meta","9",{"name":"twitter:description","content":"Nico drømmer om basketball i Europa, tror på ungdom som lærer av ungdom, og vil gi unge et trygt og gratis tilbud å vokse i."}]
+32:["$","meta","10",{"name":"twitter:image","content":"https://www.ux3m.com/bilder/sider/ungt-driv-store-drommer-og-trygg-utvikling-for-ungdom-hero.webp"}]
+33:["$","link","11",{"rel":"icon","href":"/favicon.png","type":"image/png"}]
+34:["$","link","12",{"rel":"apple-touch-icon","href":"/logo.png"}]
+35:["$","$L3b","13",{}]
+36:["$","meta",null,{"name":"next-size-adjust","content":""}]
+a:300
+3a:null
+38:true
+a:C
+c:"$undefined"
+9:"$undefined"
+37:"$undefined"
+2a:"$undefined"

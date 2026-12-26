@@ -1,0 +1,52 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2znhyg_2lztx5.js"
+3:"/_next/static/chunks/3wlsc4yhfjd3_.js"
+4:I[45345,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[17617,["$2","$3"],"default"]
+8:I[71645,["$2","$3"],"default"]
+24:"ViewportBoundary"
+25:I[97367,["$2","$3"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2","$3"],"$26"]
+28:"$Sreact.suspense"
+29:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/1gu4otncbeqtq.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"innhold","className":"innhold side","tabIndex":-1,"children":["$","article",null,{"className":"bolk","children":[null,["$","h1",null,{"children":"Kontakt"}],"$undefined","$undefined",[["$","p","0",{"children":["Ta gjerne kontakt med oss på e-post eller telefon, eller finn oss på Spond."]}],["$","h2","1",{"children":["Kom i kontakt"]}],["$","ul","2",{"className":"punkter","children":[["$","li","E-post: [UXTREMEBASKET@GMAIL.COM](mailto:UXTREMEBASKET@GMAIL.COM)",{"children":["E-post: ",["$","$L7","1",{"til":"mailto:UXTREMEBASKET@GMAIL.COM","children":"UXTREMEBASKET@GMAIL.COM"}],""]}],["$","li","Telefon: [+47 90 14 70 78](tel:+4790147078)",{"children":["Telefon: ",["$","$L7","1",{"til":"tel:+4790147078","children":"+47 90 14 70 78"}],""]}],["$","li","Spond-kode: CNAKW · [Finn oss på Spond](https://spond.com/client/groups/E05FDD8BC28A4D97B36BA46DC68F519D)",{"children":["Spond-kode: CNAKW · ",["$","$L7","1",{"til":"https://spond.com/client/groups/E05FDD8BC28A4D97B36BA46DC68F519D","children":"Finn oss på Spond"}],""]}],["$","li","[Instagram](https://www.instagram.com/uxtremebasket/)",{"children":["",["$","$L7","1",{"til":"https://www.instagram.com/uxtremebasket/","children":"Instagram"}],""]}],["$","li","[Facebook](https://www.facebook.com/uxtremebasketball/)",{"children":["","$Lf",""]}],"$L10","$L11","$L12"]}],"$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f"]]}]}],["$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"sti","t":"c","k":"kontakt","s":["blogg","personvern"]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1gu4otncbeqtq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2znhyg_2lztx5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3wlsc4yhfjd3_.js","async":true}]],["$","html",null,{"lang":"nb","className":"_5QzBrq_variable pXXCWW_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","style",null,{"dangerouslySetInnerHTML":{"__html":":root{--j-accent:#ff5a50;--j-accent-rgb:255 90 80;--j-button:#d3121a;--j-on-button:#ffffff;--j-accent-deep:#973c39;--j-accent-light:#ff5a50;--j-main:#d3121a;--j-main-rgb:211 18 26;--j-main-deep:#ad131a;--j-soft-rgb:255 210 207;--j-ink:#17181c;--j-ink-rgb:23 24 28;--j-ink-2:#292a2d;--j-ink-2-rgb:41 42 45;--j-ink-3:#3f4043;--j-ink-muted:#6c6c6d;--j-paper:#f7f5f2;--j-paper-rgb:247 245 242;--j-paper-2:#faf9f7;--j-paper-2-rgb:250 249 247;--j-paper-3:#d8d6d4;--j-paper-muted:#a2a1a1;--j-night:#0f1118;--j-night-rgb:15 17 24;--j-veil-0:#10214d;--j-veil-1:#16306a;--j-veil-2:#32497c;--j-veil-day-0:#0b1534;--j-veil-day-1:#192a57;--j-veil-day-2:#22386e;--display:var(--font-display), sans-serif;--body:var(--font-body), system-ui, sans-serif;--mono:ui-monospace, \"SFMono-Regular\", Consolas, monospace;--j-note-font:var(--font-body), system-ui, sans-serif}"}}]}],["$","body",null,{"id":"top","children":[["$","a",null,{"className":"skip-link","href":"#innhold","children":"Hopp til innholdet"}],["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"lost","children":[["$","h1",null,{"children":"Utenfor banen"}],["$","p",null,{"children":"Siden du leter etter finnes ikke."}],["$","a",null,{"className":"btn","href":"/","children":"Til forsiden"}]]}],[]]}],["$","footer",null,{"className":"site-footer","children":[["$","span",null,{"children":"Rolvsøy Streetbasketball Klubb · Org.nr. 929 304 829"}],["$","nav",null,{"aria-label":"Sosiale medier","children":[["$","$L7","Instagram",{"til":"https://www.instagram.com/uxtremebasket","children":"Instagram"}],["$","$L7","TikTok",{"til":"https://www.tiktok.com/@uxtreme","children":"TikTok"}],["$","$L7","Facebook",{"til":"https://www.facebook.com/uxtremebasketball","children":"Facebook"}],["$","$L7","YouTube",{"til":"https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw","children":"YouTube"}],["$","$L7","LinkedIn",{"til":"https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb","children":"LinkedIn"}]]}],["$","$L7",null,{"til":"/personvern","children":"Personvern"}]]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#17181d"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kontakt | Uxtreme"}],["$","meta","1",{"name":"description","content":"Kontakt Team Uxtreme – e-post, telefon og Spond."}],["$","link","2",{"rel":"canonical","href":"https://www.ux3m.com/kontakt"}],["$","meta","3",{"property":"og:title","content":"Kontakt"}],["$","meta","4",{"property":"og:description","content":"Kontakt Team Uxtreme – e-post, telefon og Spond."}],["$","meta","5",{"property":"og:url","content":"https://www.ux3m.com/kontakt"}],["$","meta","6",{"property":"og:image","content":"https://www.ux3m.com/og.jpg"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Kontakt"}],["$","meta","9",{"name":"twitter:description","content":"Kontakt Team Uxtreme – e-post, telefon og Spond."}],["$","meta","10",{"name":"twitter:image","content":"https://www.ux3m.com/og.jpg"}],["$","link","11",{"rel":"icon","href":"/favicon.png","type":"image/png"}],["$","link","12",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L29","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2a","v":null,"s":"$a"}},"u":"$@2b","b":"ajemdkVtkKvVjx02_VH2r"}
+2c:I[97367,["$2","$3"],"OutletBoundary"]
+:HL["/_next/static/chunks/19iatc9nxad0z.css","style"]
+:HL["/_next/static/chunks/1d_8p2hwj756r.css","style"]
+f:["$","$L7","1",{"til":"https://www.facebook.com/uxtremebasketball/","children":"Facebook"}]
+10:["$","li","[LinkedIn](https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb/)",{"children":["",["$","$L7","1",{"til":"https://www.linkedin.com/company/rolvs%C3%B8y-streetbasketball-klubb/","children":"LinkedIn"}],""]}]
+11:["$","li","[YouTube](https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw)",{"children":["",["$","$L7","1",{"til":"https://www.youtube.com/channel/UC2z2Bf2M0V4pdJaNg3zl2tw","children":"YouTube"}],""]}]
+12:["$","li","[TikTok](https://www.tiktok.com/@uxtreme)",{"children":["",["$","$L7","1",{"til":"https://www.tiktok.com/@uxtreme","children":"TikTok"}],""]}]
+13:["$","h2","3",{"children":["Team Uxtreme"]}]
+14:["$","figure","4",{"className":"hoy","children":[["$","img",null,{"src":"/bilder/sider/team-mihail.webp","alt":"Mihail Mihaylov","width":1120,"height":1400,"loading":"lazy","decoding":"async"}],"$undefined"]}]
+15:["$","h3","5",{"children":["Mihail Mihaylov"]}]
+16:["$","p","6",{"children":["Styreleder"]}]
+17:["$","p","7",{"children":["Mihail Mihaylov er styreleder for klubben og en aktiv FIBA 3x3-spiller for Uxtreme. Han kombinerer sin lidenskap for basketball med sterk ledelse og erfaring som trener, noe som har bidratt til klubbens suksess både lokalt og internasjonalt. Mihail spiller en nøkkelrolle i klubbens utvikling og arbeider aktivt for å fremme basketball blant barn og ungdom, samtidig som han selv deltar i konkurranser på høyt nivå innen 3x3-formatet."]}]
+18:["$","figure","8",{"className":"hoy","children":[["$","img",null,{"src":"/bilder/sider/team-dennis.webp","alt":"Dennis Johansen","width":1119,"height":1400,"loading":"lazy","decoding":"async"}],"$undefined"]}]
+19:["$","h3","9",{"children":["Dennis Johansen"]}]
+1a:["$","p","10",{"children":["Hovedtrener"]}]
+1b:["$","p","11",{"children":["Dennis Johansen, vår hovedtrener, har omfattende erfaring som spiller i BLNO og flere lag i Europa, inkludert EURO CUP. Han er en dedikert coach med stor kunnskap og lidenskap for basketball. Dennis er hovedpersonen som utarbeider det sportslige opplegget og trener lagene våre."]}]
+1c:["$","figure","12",{"children":[["$","img",null,{"src":"/bilder/sider/team-linnea.webp","alt":"Linnea Johansen","width":1024,"height":1000,"loading":"lazy","decoding":"async"}],"$undefined"]}]
+1d:["$","h3","13",{"children":["Linnea Johansen"]}]
+1e:["$","p","14",{"children":["Prosjektleder"]}]
+1f:["$","p","15",{"children":["Hos Rolvsøy Streetbasketball Klubb jobber Linnea i kulissene med ansvar for prosjektering, oppfølging, evaluering og økonomi. Med en utdannelse innen innovasjon og prosjektledelse og en brennende interesse for inkludering og sosial innovasjon, sørger hun for at klubbens prosjekter gir varige resultater."]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/19iatc9nxad0z.css","precedence":"next"}]
+21:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1d_8p2hwj756r.css","precedence":"next"}]
+22:["$","$L2c",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+a:300
+2d:null
+2b:true
+a:C
+c:"$undefined"
+9:"$undefined"
+2a:"$undefined"
+23:"$undefined"
