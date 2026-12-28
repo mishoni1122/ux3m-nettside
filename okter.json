@@ -1,14 +1,6 @@
 {
- "oppdatert": "2026-12-27T11:45",
+ "oppdatert": "2026-12-28T11:45",
  "okter": [
-  {
-   "start": "2026-12-27T14:00",
-   "slutt": "2026-12-27T17:00",
-   "tittel": "Open Gym",
-   "type": "open gym",
-   "sted": "Trosvik skole",
-   "kort": "Trosvik"
-  },
   {
    "start": "2026-12-28T19:30",
    "slutt": null,
@@ -160,6 +152,14 @@
    "type": "open gym",
    "sted": "Haugeåsen ungdomsskole",
    "kort": "Haugeåsen"
+  },
+  {
+   "start": "2027-01-16T14:00",
+   "slutt": "2027-01-16T17:30",
+   "tittel": "Open Gym",
+   "type": "open gym",
+   "sted": "Trosvik skole",
+   "kort": "Trosvik"
   }
  ]
 }
