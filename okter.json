@@ -1,22 +1,6 @@
 {
- "oppdatert": "2026-12-31T13:05",
+ "oppdatert": "2027-01-02T11:45",
  "okter": [
-  {
-   "start": "2026-12-31T20:00",
-   "slutt": null,
-   "tittel": "Trening, Academy",
-   "type": "trening",
-   "sted": "Trosvik skole",
-   "kort": "Trosvik"
-  },
-  {
-   "start": "2027-01-01T18:00",
-   "slutt": null,
-   "tittel": "Open Gym, all sport",
-   "type": "open gym",
-   "sted": "Haugeåsen ungdomsskole",
-   "kort": "Haugeåsen"
-  },
   {
    "start": "2027-01-02T14:00",
    "slutt": "2027-01-02T17:30",
@@ -155,6 +139,22 @@
   },
   {
    "start": "2027-01-19T20:00",
+   "slutt": null,
+   "tittel": "Trening, Academy",
+   "type": "trening",
+   "sted": "Trosvik skole",
+   "kort": "Trosvik"
+  },
+  {
+   "start": "2027-01-20T20:00",
+   "slutt": null,
+   "tittel": "Trening, Academy",
+   "type": "trening",
+   "sted": "Trosvik skole",
+   "kort": "Trosvik"
+  },
+  {
+   "start": "2027-01-21T20:00",
    "slutt": null,
    "tittel": "Trening, Academy",
    "type": "trening",
